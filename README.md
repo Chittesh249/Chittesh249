@@ -36,7 +36,7 @@
 <!-- ================= ABOUT ME ================= -->
 
 <h2>
-  <img src="https://img.shields.io/badge/01-ABOUT%20ME-FF4655?style=flat-square&labelColor=0D0D0F" />
+  <img src="https://img.shields.io/badge/ABOUT%20ME-FF4655?style=flat-square" />
 </h2>
 
 <table>
@@ -87,34 +87,34 @@ MINDSET    : Build. Break. Improve.
 <!-- ================= TECH STACK ================= -->
 
 <h2>
-  <img src="https://img.shields.io/badge/02-TECH%20ARSENAL-FF4655?style=flat-square&labelColor=0D0D0F" />
+  <img src="https://img.shields.io/badge/TECH%20ARSENAL-FF4655?style=flat-square" />
 </h2>
 
-### `01 / Programming Languages`
+### `Programming Languages`
 
 <p>
   <img src="https://skillicons.dev/icons?i=c,java,python,js,ts,go,haskell&theme=dark" />
 </p>
 
-### `02 / Frontend & Mobile`
+### `Frontend & Mobile`
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,nextjs,vue,html,css,tailwind,flutter&theme=dark" />
 </p>
 
-### `03 / Backend & Databases`
+### `Backend & Databases`
 
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,mysql,firebase,supabase&theme=dark" />
 </p>
 
-### `04 / AI, ML & Computer Vision`
+### `AI, ML & Computer Vision`
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv&theme=dark" />
 </p>
 
-### `05 / Tools & Infrastructure`
+### `Tools & Infrastructure`
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,docker,aws,linux,vscode,postman&theme=dark" />
@@ -125,7 +125,7 @@ MINDSET    : Build. Break. Improve.
 <!-- ================= PROJECTS ================= -->
 
 <h2>
-  <img src="https://img.shields.io/badge/03-FEATURED%20PROJECTS-FF4655?style=flat-square&labelColor=0D0D0F" />
+  <img src="https://img.shields.io/badge/FEATURED%20PROJECTS-FF4655?style=flat-square" />
 </h2>
 
 <table>
@@ -201,7 +201,7 @@ Continuously experimenting with new ideas and building projects across software 
 <!-- ================= GITHUB STATS ================= -->
 
 <h2>
-  <img src="https://img.shields.io/badge/04-GITHUB%20PERFORMANCE-FF4655?style=flat-square&labelColor=0D0D0F" />
+  <img src="https://img.shields.io/badge/GITHUB%20PERFORMANCE-FF4655?style=flat-square" />
 </h2>
 
 <p align="center">
@@ -218,7 +218,7 @@ Continuously experimenting with new ideas and building projects across software 
 <!-- ================= ACHIEVEMENTS ================= -->
 
 <h2>
-  <img src="https://img.shields.io/badge/05-ACHIEVEMENTS-FF4655?style=flat-square&labelColor=0D0D0F" />
+  <img src="https://img.shields.io/badge/ACHIEVEMENTS-FF4655?style=flat-square" />
 </h2>
 
 <table>
@@ -240,7 +240,7 @@ Developed an AI-based Skill Gap Analyzer with intelligent course recommendations
 <!-- ================= CONNECT ================= -->
 
 <h2>
-  <img src="https://img.shields.io/badge/06-LET'S%20CONNECT-FF4655?style=flat-square&labelColor=0D0D0F" />
+  <img src="https://img.shields.io/badge/LET'S%20CONNECT-FF4655?style=flat-square" />
 </h2>
 
 <p align="center">
